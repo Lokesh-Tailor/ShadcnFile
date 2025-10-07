@@ -86,7 +86,7 @@ export default function ResponsiveNavbar() {
       <div className="flex items-center justify-between px-4 py-3 md:py-4 max-w-7xl mx-auto">
         {/* ✅ Logo  */}
         <div className="flex items-center">
-          <span className="font-bold text-4xl">Food.</span>
+          <span className="font-bold text-4xl">Healty-Food</span>
         </div>
 
         {/* ✅ Desktop Menu */}
